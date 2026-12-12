@@ -1,0 +1,6 @@
+# 本地验证/临时文件，不提交
+_.mjs
+_*.mjs
+node_modules/
+.DS_Store
+*.log
