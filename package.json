@@ -1,7 +1,7 @@
 {
   "name": "magpie-gongyi-plugins",
-  "version": "1.3.0",
-  "description": "Magpie provider plugins for three public-welfare API relays: apifuli (AI福利站), 星驰API (xingchiapi) and 100milionseek. OpenAI-compatible provider + daily check-in.",
+  "version": "1.4.0",
+  "description": "Magpie provider plugins for public-welfare API relays: apifuli (AI福利站) and 100milionseek. OpenAI-compatible provider + multi-account + daily check-in.",
   "type": "module",
   "main": "./index.mjs",
   "exports": {
@@ -20,7 +20,6 @@
     "openai-compatible",
     "gongyi",
     "apifuli",
-    "xingchi",
     "100milionseek"
   ],
   "license": "MIT",
